@@ -1,1 +1,0 @@
-* Install linux on the ZYBO
